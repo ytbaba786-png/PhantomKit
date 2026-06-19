@@ -61,7 +61,7 @@ PhantomKit/
 
 ### 1. Clone / Create Project
 ```bash
-mkdir -p ~/PhantomKit && cd ~/PhantomKit
+git clone https://github.com/ytbaba786-png/PhantomKit.git && cd ~/PhantomKit
 ```
 
 ### 2. Install Python Dependencies
