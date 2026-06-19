@@ -1,0 +1,116 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+  background: #0a0a0a;
+  color: #00ff41;
+  font-family: 'Courier New', monospace;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.terminal {
+  background: #0d0d0d;
+  border: 2px solid #00ff41;
+  border-radius: 12px;
+  padding: 30px;
+  max-width: 900px;
+  width: 95%;
+  box-shadow: 0 0 60px rgba(0,255,65,0.15);
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 20px;
+}
+.header .title {
+  display: block;
+  font-size: 18px;
+  letter-spacing: 2px;
+  color: #00ff41;
+  text-shadow: 0 0 10px rgba(0,255,65,0.3);
+}
+.header .dev {
+  display: block;
+  font-size: 13px;
+  color: #00cc33;
+  margin-top: 6px;
+  letter-spacing: 3px;
+}
+
+.menu {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 8px;
+  margin: 20px 0;
+}
+.menu-item {
+  background: #111;
+  border: 1px solid #1a1a1a;
+  padding: 10px 6px;
+  text-align: center;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.3s;
+  font-size: 13px;
+  color: #00ff41;
+}
+.menu-item:hover {
+  background: #00ff41;
+  color: #000;
+  border-color: #00ff41;
+  box-shadow: 0 0 20px rgba(0,255,65,0.2);
+}
+
+.panel {
+  background: #0a0a0a;
+  border: 1px solid #1a1a1a;
+  border-radius: 8px;
+  padding: 16px;
+  margin: 16px 0;
+}
+.info {
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+  margin-bottom: 12px;
+  color: #00cc33;
+}
+.info span { background: #111; padding: 4px 12px; border-radius: 4px; }
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.actions button {
+  background: #111;
+  border: 1px solid #00ff41;
+  color: #00ff41;
+  padding: 8px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-family: 'Courier New', monospace;
+  font-size: 13px;
+  transition: all 0.3s;
+}
+.actions button:hover {
+  background: #00ff41;
+  color: #000;
+  box-shadow: 0 0 20px rgba(0,255,65,0.2);
+}
+
+.footer {
+  text-align: center;
+  margin-top: 20px;
+  font-size: 12px;
+  color: #006622;
+  letter-spacing: 1px;
+}
+.footer span { display: block; }
+
+/* Responsive */
+@media (max-width: 600px) {
+  .menu { grid-template-columns: repeat(3, 1fr); }
+  .info { flex-direction: column; gap: 6px; }
+}

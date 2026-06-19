@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+*.pyo
+data/
+victim_pics/
+victim_videos/
+victim_sounds/
+stealed_data.txt
+.tunnel_url
+.current_template
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+instance/
+.env
