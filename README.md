@@ -207,8 +207,7 @@ Unauthorized use is **strictly prohibited**.
 ## 👤 DEVELOPER
 
 **VYOMRATHOD** — *THE UNKNOWN HACKER*  
-[GitHub](https://github.com/VYOMRATHOD)  
-[Twitter](https://twitter.com/VYOMRATHOD)
+[GitHub](https://github.com/ytbaba786-png)  
 
 ---
 
